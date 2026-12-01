@@ -1,0 +1,239 @@
+/* CSS - ARENA PRO SPORTS*/
+
+/* 1. RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. ESTILOS GERAIS */
+body.pagina-catalogo {
+    background-color: #050a14;
+    color: #cce7ff;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* 3. CABEÇALHO */
+#cabecalho-principal {
+    background-color: #0a192f;
+    color: #7cc4fa;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 4px solid #0077ff;
+}
+
+#cabecalho-principal h1 {
+    font-size: 28px;
+    color: #cce7ff;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+#cabecalho-principal p {
+    color: #52a8ff;
+}
+
+#cabecalho-principal hr {
+    width: 60%;
+    margin: 20px auto 0 auto;
+    border: none;
+    height: 1px;
+    background-color: #004080;
+}
+
+/* 4. CONTAINER PRINCIPAL */
+#conteudo-principal {
+    width: 90%;
+    max-width: 1050px;
+    margin: 30px auto;
+}
+
+/* 5. SEÇÕES E TÍTULOS */
+section {
+    background-color: #081226;
+    border: 2px solid #004080;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+section > p {
+    margin-bottom: 16px;
+}
+
+h2, h3 {
+    color: #7cc4fa;
+}
+
+h2 {
+    font-size: 20px;
+    border-bottom: 2px solid #0077ff;
+    padding-bottom: 6px;
+    margin-bottom: 14px;
+}
+
+h3 {
+    color: #3399ff;
+    font-size: 16px;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+hr {
+    border: none;
+    height: 1px;
+    background-color: #004080;
+    margin: 25px 0;
+}
+
+/* 6. LISTAS E GLOSSÁRIO */
+.lista-categorias,
+.lista-ranking {
+    padding-left: 25px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.sublista-categorias {
+    padding-left: 20px;
+    list-style-type: circle;
+}
+
+.lista-categorias strong,
+.lista-ranking em {
+    color: #7cc4fa;
+}
+
+.glossario-tecnico dt {
+    background-color: #002b59;
+    color: #cce7ff;
+    padding: 8px 12px;
+    margin-top: 12px;
+    border-left: 4px solid #0077ff;
+}
+
+.glossario-tecnico dd {
+    background-color: #040914;
+    color: #99ceff;
+    padding: 10px 12px;
+    border: 1px solid #003366;
+}
+
+/* 7. TABELAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    background-color: #040914;
+}
+
+caption {
+    text-align: left;
+    margin-bottom: 10px;
+    color: #7cc4fa;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #004080;
+}
+
+th {
+    background-color: #003366;
+    color: #cce7ff;
+}
+
+td {
+    background-color: #061021;
+    color: #cce7ff;
+}
+
+.tabela-produtos tbody tr:nth-child(even) td {
+    background-color: #091730;
+}
+
+.celula-categoria {
+    background-color: #001f3f;
+    color: #7cc4fa;
+    text-align: center;
+}
+
+.texto-centro {
+    text-align: center;
+}
+
+.texto-direita {
+    text-align: right;
+}
+
+.tabela-fornecedores-filha {
+    margin-top: 0;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: #004080;
+}
+
+.tabela-fornecedores-filha td {
+    background-color: #000000;
+}
+
+/* 8. FORMULÁRIO */
+.grupo-campos {
+    border: 2px solid #0059b3;
+    background-color: #040914;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+}
+
+.grupo-campos legend {
+    background-color: #0059b3;
+    color: #cce7ff;
+    font-weight: bold;
+    padding: 5px 12px;
+    border-radius: 4px;
+}
+
+.campo-form {
+    margin-bottom: 15px;
+}
+
+.campo-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #7cc4fa;
+    font-weight: bold;
+}
+
+.campo-form input[type="text"],
+.campo-form input[type="email"],
+.campo-form input[type="tel"],
+.campo-form input[type="date"],
+.campo-form select,
+.campo-form textarea {
+    width: 100%;
+    padding: 9px;
+    background-color: #000000;
+    color: #cce7ff;
+    border: 1px solid #0077ff;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+/* Tipografia (Arial e line-height: 1.6): Garante leitura fácil e evita linhas apertadas.
+
+Reset (box-sizing: border-box): Remove margens padrão e impede que bordas/paddings alterem o tamanho das caixas.
+
+Centralização (max-width: 1050px e margin: auto): Mantém o conteúdo alinhado no centro em telas grandes.
+
+Espaçamento (padding e margin nas seções): Separa visualmente cada bloco de conteúdo.
+
+Tabelas (border-collapse e linhas alternadas): Une as bordas e facilita a leitura horizontal dos dados.
+
+Formulário (:focus e :hover): Organiza os campos verticalmente e dá retorno visual ao digitar ou passar o mouse nos botões.
+
+Responsividade (@media): Adapta as larguras e permite rolar as tabelas lateralmente no celular. /*
